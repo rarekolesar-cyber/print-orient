@@ -1,5 +1,7 @@
 # print-orient
 
+[![tests](https://github.com/rarekolesar-cyber/print-orient/actions/workflows/tests.yml/badge.svg)](https://github.com/rarekolesar-cyber/print-orient/actions/workflows/tests.yml)
+
 Suggest how to place a model on the build plate with little support. Reads and writes STL and 3MF, and needs only numpy.
 
 ```
